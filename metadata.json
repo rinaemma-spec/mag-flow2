@@ -1,0 +1,8 @@
+{
+  "name": "Mag-Flow Intelligence Suite",
+  "description": "Integrated platform for electrical machine design, analysis, and testing analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
